@@ -1,11 +1,11 @@
-# Zdravo, ja sam Faris 👋
+# Zdravo, ja sam Faris
 
 Student 3. godine **Informatike i računarstva** na **IPI Akademiji Tuzla**.
 Pravim desktop aplikacije i baze podataka, a trenutno se najviše bavim **Javom**.
 
-- 🎓 Očekivani završetak studija: 2028.
-- 🌱 Trenutno učim: Java (OOP, Swing, MongoDB), Git, Linux
-- 💼 Tražim **junior IT poziciju ili praksu** (Tuzla ili remote)
+- Očekivani završetak studija: 2028.
+- Trenutno učim: Java (OOP, Swing, MongoDB), Git, Linux
+- Tražim **junior IT poziciju ili praksu** (Tuzla ili remote)
 
 ## Tehnologije
 
